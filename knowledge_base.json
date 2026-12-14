@@ -1,0 +1,128 @@
+
+{
+  "diseases": [
+    {
+      "name": "Common Cold",
+      "keywords": [
+        "cold", "sneezing", "runny nose",
+        "blocked nose", "sore throat"
+      ],
+      "symptoms": [
+        "Sneezing",
+        "Runny or blocked nose",
+        "Sore throat",
+        "Mild cough"
+      ],
+      "causes": "Usually caused by respiratory viruses.",
+      "advice": "Get adequate rest, drink fluids and maintain hygiene.",
+      "prevention": "Wash hands regularly and avoid close contact with infected people.",
+      "medicine": "Paracetamol/acetaminophen may relieve fever or aches if it is safe for you. Saline nasal spray or simple throat lozenges may help local symptoms. Antibiotics are not appropriate for an uncomplicated viral cold."
+    },
+    {
+      "name": "Headache",
+      "keywords": [
+        "headache", "head pain", "pain in head",
+        "head is paining"
+      ],
+      "symptoms": [
+        "Pain in the head",
+        "Pressure around the forehead",
+        "Sensitivity to light in some cases"
+      ],
+      "causes": "Possible causes include stress, dehydration, lack of sleep and migraine.",
+      "advice": "Rest in a comfortable place and drink enough water. Seek medical advice if it persists.",
+      "prevention": "Maintain regular sleep, hydration and stress management.",
+      "medicine": "For an otherwise suitable adult, paracetamol/acetaminophen or ibuprofen may help temporary headache pain. Check with a pharmacist if you have kidney, liver or stomach problems, take blood thinners, are pregnant or need medicine for a child."
+    },
+    {
+      "name": "Fever",
+      "keywords": [
+        "fever", "high temperature", "body temperature",
+        "feeling hot", "temperature"
+      ],
+      "symptoms": [
+        "Raised body temperature",
+        "Chills",
+        "Sweating",
+        "Weakness"
+      ],
+      "causes": "Fever can occur due to infections and other medical conditions.",
+      "advice": "Drink fluids, rest and monitor your temperature. Consult a doctor if fever is high, persistent or accompanied by concerning symptoms.",
+      "prevention": "Maintain personal hygiene and follow recommended vaccinations.",
+      "medicine": "Paracetamol/acetaminophen or ibuprofen may reduce fever if safe for the person's age and health. Avoid aspirin in children or teenagers. The label dose and instructions must be followed."
+    },
+    {
+      "name": "Diabetes",
+      "keywords": [
+        "diabetes", "high sugar", "blood sugar",
+        "frequent urination", "excessive thirst"
+      ],
+      "symptoms": [
+        "Frequent urination",
+        "Increased thirst",
+        "Increased hunger",
+        "Fatigue",
+        "Unexplained weight loss"
+      ],
+      "causes": "Diabetes is a condition involving problems with blood glucose regulation.",
+      "advice": "Consult a healthcare professional and get appropriate blood glucose testing.",
+      "prevention": "Healthy eating, regular physical activity and maintaining a healthy weight can reduce the risk of type 2 diabetes.",
+      "medicine": "Diabetes medicines, including insulin or oral antidiabetic drugs, require individualized prescription and monitoring. Do not start or change them based on symptom information alone."
+    },
+    {
+      "name": "Migraine",
+      "keywords": [
+        "migraine", "severe headache",
+        "one side headache", "light sensitivity"
+      ],
+      "symptoms": [
+        "Moderate or severe headache",
+        "Pain sometimes on one side",
+        "Nausea",
+        "Sensitivity to light or sound"
+      ],
+      "causes": "Migraine is a neurological condition with several possible triggers.",
+      "advice": "Rest in a quiet, dark room and consult a doctor for appropriate treatment.",
+      "prevention": "Maintain regular sleep and identify possible personal triggers.",
+      "medicine": "Some people can use paracetamol/acetaminophen or ibuprofen early in an attack if safe for them. Prescription migraine medicines, including triptans, require medical assessment and are not suitable for everyone."
+    },
+    {
+      "name": "Acidity",
+      "keywords": [
+        "acidity", "heartburn", "acid reflux",
+        "burning stomach", "chest burning"
+      ],
+      "symptoms": [
+        "Burning sensation in the chest",
+        "Acid taste in the mouth",
+        "Discomfort after meals"
+      ],
+      "causes": "May occur when stomach acid flows back into the food pipe.",
+      "advice": "Eat smaller meals and avoid lying down immediately after eating. Consult a doctor if symptoms persist.",
+      "prevention": "Identify food triggers and maintain healthy eating habits.",
+      "medicine": "Antacids may provide short-term relief. H2 blockers or proton-pump inhibitors can be options, but use the lowest appropriate duration and ask a pharmacist or doctor, especially for regular use or if symptoms are persistent."
+    },
+    {
+      "name": "Diarrhea",
+      "keywords": [
+        "diarrhea", "loose motions",
+        "loose stools", "frequent loose motion"
+      ],
+      "symptoms": [
+        "Frequent loose stools",
+        "Stomach cramps",
+        "Possible dehydration"
+      ],
+      "causes": "Possible causes include infections, food-related illness and digestive problems.",
+      "advice": "Use oral rehydration solution (ORS) as directed and drink safe fluids. Seek medical attention for blood in stools, severe dehydration or persistent symptoms.",
+      "prevention": "Drink safe water and maintain food hygiene.",
+      "medicine": "The primary treatment is oral rehydration solution (ORS) rather than a medicine. Anti-diarrheal medicines are not suitable for everyone and should not be used in children or when blood or fever is present without professional advice."
+    }
+  ],
+  "general": {
+    "greeting": "Hello! Welcome to Medical Chatbot. How can I help you with general health information today?",
+    "medicine": "I cannot prescribe medicines or recommend a personal dosage. Medicine selection depends on age, allergies, pregnancy status, medical conditions and other medicines. Please consult a qualified doctor or pharmacist.",
+    "fallback": "Sorry, I could not find relevant information in my knowledge base. Please describe your symptoms differently or consult a healthcare professional.",
+    "emergency": "Your symptoms may require urgent medical attention. If you have severe breathing difficulty, chest pain, fainting, stroke symptoms or severe bleeding, contact emergency medical services immediately. In India, call 112."
+  }
+}
